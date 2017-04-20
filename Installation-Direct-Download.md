@@ -5,4 +5,4 @@ If you do not want to use composer, you can grab the SDK zip that contains Paypa
 1. TODO...
 
 ## Next Step
-* [[Making First Call|Making First Call]]
+* [[Samples | Samples]]
