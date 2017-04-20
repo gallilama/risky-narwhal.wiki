@@ -7,6 +7,7 @@
 * [[ Samples ]]
 * [[ Adding Configuration | Adding-Configuration ]]
 * [[ Making Your First Call | Making-First-Call ]]
+* [[ Verification | Verification ]]
 
 **Configurations**
 
