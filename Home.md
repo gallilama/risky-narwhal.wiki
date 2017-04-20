@@ -3,7 +3,7 @@
 In this wiki, we will talk about installing, checking out samples, configurations, and advanced settings in our SDK. This documentation is specific to SDK uses only.
 
 ## First Step
-* Link to Installing the SDK
+* [[Installing the SDK|Installation]]
 
 ## Latest Updates
 * Some news here...
