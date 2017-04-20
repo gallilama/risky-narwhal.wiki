@@ -8,4 +8,4 @@ There are two ways to install PHP SDK, One using composer as your dependency man
 * Anything else?
 
 ## Next Step
-* [[Making First Call|Making-First-Call]]
+* [[Samples|Samples]]
