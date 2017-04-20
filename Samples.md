@@ -1,1 +1,4 @@
-What type of samples would we want to include here?  Should the integration tests be run as the samples after configuration has been added?
+This page should talk about the samples that are run (the integration tests) when the SDK is built, or that can be run by a separate command (e.g. `phpunit --configuration phpunit.xml`)
+
+## Next Step
+* [[Adding Configuration | Adding-Configuration ]]
