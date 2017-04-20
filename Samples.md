@@ -1,0 +1,1 @@
+What type of samples would we want to include here?  Should the integration tests be run as the samples after configuration has been added?
