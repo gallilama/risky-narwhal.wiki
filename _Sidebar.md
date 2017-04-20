@@ -4,8 +4,8 @@
 * [[ Installation ]]
     * [[ Composer | Installation-Composer ]]
     * [[ Direct Download | Installation-Direct-Download ]]
-* [[ Adding Configuration | Adding-Configuration ]]
 * [[ Samples ]]
+* [[ Adding Configuration | Adding-Configuration ]]
 * [[ Making Your First Call | Making-First-Call ]]
 
 **Configurations**
