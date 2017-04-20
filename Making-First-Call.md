@@ -4,4 +4,4 @@ Once the [[Installation|Installation]] process is complete, you can make your fi
 TODO...an amazingly effective example here
 
 ## Next Step
-* [[Adding Configuration|Adding-Configuration]]
+* [[Verification | Verification]]
