@@ -8,9 +8,9 @@
 * [[ Adding Configuration | Adding-Configuration ]]
 * [[ Making Your First Call | Making-First-Call ]]
 * [[ Verification | Verification ]]
+* [[ Go Live | Go-Live ]]
 
 **Configurations**
 
 * [[ Logging ]]
-* [[ Caching ]]
 * [[ Curl Options ]]
